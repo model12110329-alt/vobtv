@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-25",
+  "video_id": "92a40ee5eda599d0a49e730c46e29660",
+  "project_url": "https://app.heygen.com/videos/92a40ee5eda599d0a49e730c46e29660",
+  "render_status": "completed",
+  "duration_seconds": 58.9322,
+  "avatar_id": "180ccaa515f34bdfb51dd4a9adb7fa7a",
+  "voice_id": "3c88a69835dd4410a3db899f6f3594a0",
+  "file_verification_status": "blocked_environment_offline",
+  "publication_status": "not_published",
+  "video_path": null,
+  "reason": "Execution environment went offline after image generation and HeyGen submission. Local image originals and rendered video bytes cannot be accessed for upload and full verification. No changes made to live news data or player.",
+  "script_path": "news-archive/2026-12-25/anchor-script.md"
+}
